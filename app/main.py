@@ -25,7 +25,7 @@ def on_startup():
     create_db_and_tables()
 
 # Registro de rutas
-app.include_router(auth.router, prefix='/auth', tags=['Authentication'])
+app.include_router(auth.router, prefix='/api/v1/auth', tags=['Authentication'])
 app.include_router(entities.router, prefix='/api/v1/entities', tags=['Entities'])
 app.include_router(config.router, prefix='/api/v1/config', tags=['Config'])
 app.include_router(scheduler.router, prefix='/api/v1/scheduler', tags=['Scheduler'])
